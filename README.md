@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Razvan 👋</h1>
-<p align="center"><b>Founder of Sumar</b> · Networking & cybersecurity · App developer</p>
+<p align="center"><b>Founder of Sumar</b> · Networking & Cybersecurity · App developer</p>
 
 <p align="center">
   <a href="https://sumar-ro-k7m2q.azurewebsites.net"><img src="https://img.shields.io/badge/Sumar-Try%20it%20in%20your%20browser-3B5BFF?style=for-the-badge" alt="Try Sumar" /></a>
